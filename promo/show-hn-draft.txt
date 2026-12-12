@@ -1,0 +1,20 @@
+Matcha Search – a privacy-first Windows browser (no telemetry, no accounts) with a visible AI agent bridge
+
+Submitted as Show HN per https://news.ycombinator.com/newsfaq.html (“Show HN is for sharing your personal work”).
+
+Hi HN,
+
+I built Matcha Search, a privacy-first browser for Windows (WPF + WebView2). Defaults that matter: no telemetry SDK, no accounts, no sync; trackers are matched at network level before the request leaves (109k+ EasyList/EasyPrivacy rules), DNS-over-HTTPS and HTTPS-only are on by default, and updates verify a SHA-256 manifest before applying.
+
+The part I’m proudest of is the Agent Bridge: a loopback-only local bridge (per-launch token) that lets AI agents (Claude Code, Qoder, Codex, OpenClaw) drive your *visible* Matcha window — tabs, clicks, fills, screenshots — instead of a headless browser you never see. Actions highlight the target element, sensitive steps (submit/pay/sign-in/password fields) pause for your in-browser approval, and you can stop the agent anytime. The skill ships as an Apache-2.0 repo and on ClawHub.
+
+Free installer + portable ZIP: https://powerss1.github.io/matcha-search-releases/
+Skill: https://github.com/Powerss1/matcha-agent-skill · https://clawhub.ai/powerss1/skills/matcha-agent
+
+Happy to answer questions about the bridge protocol (NDJSON over loopback TCP) or the tracker-blocking approach.
+
+---
+
+Notes for the submitter (not part of the post):
+- Requires an HN account with some karma (new accounts are flagged); post during US weekday morning for best visibility.
+- Follow up in comments honestly; disclose AI-assisted writing if asked. No astroturfing, no vote rings.

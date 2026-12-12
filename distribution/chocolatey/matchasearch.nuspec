@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>matchasearch</id>
+    <version>1.1.15</version>
+    <title>Matcha Search</title>
+    <authors>Powerss1</authors>
+    <owners>Powerss1</owners>
+    <projectUrl>https://powerss1.github.io/matcha-search-releases/</projectUrl>
+    <packageSourceUrl>https://github.com/Powerss1/matcha-search-releases</packageSourceUrl>
+    <licenseUrl>https://powerss1.github.io/matcha-search-releases/</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/Powerss1/matcha-search-releases</packageSourceUrl>
+    <bugTrackerUrl>https://github.com/Powerss1/matcha-search-releases/issues</bugTrackerUrl>
+    <iconUrl>https://powerss1.github.io/matcha-search-releases/og.png</iconUrl>
+    <summary>Privacy-first browser for Windows. No telemetry, no accounts, no sync.</summary>
+    <description>Matcha Search is a privacy-first browser for Windows with network-level tracker blocking, encrypted DNS, HTTPS-only transport and SHA-256-verified in-place updates. Includes an optional local Agent Bridge that lets AI assistants drive your visible browser window with in-browser approval.</description>
+    <tags>browser privacy windows tracker-blocking encrypted-dns no-telemetry portable</tags>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

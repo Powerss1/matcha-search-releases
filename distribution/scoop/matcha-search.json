@@ -1,0 +1,33 @@
+{
+    "version": "1.1.15",
+    "description": "Privacy-first browser for Windows. No telemetry, no accounts, no sync; network-level tracker blocking, encrypted DNS, signed updates.",
+    "homepage": "https://powerss1.github.io/matcha-search-releases/",
+    "license": "Proprietary",
+    "url": "https://github.com/Powerss1/matcha-search-releases/releases/download/v1.1.15/MatchaSearch-setup-x64-1.1.15.exe",
+    "hash": "db068a0bc5b516fa8fa127b250ca52c1c15a1a38b45c919e7e84585f9e5b70ad",
+    "installer": {
+        "script": [
+            "Start-Process -FilePath \"$dir\\MatchaSearch-setup-x64-1.1.15.exe\" -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART' -Wait"
+        ]
+    },
+    "uninstaller": {
+        "script": "Get-ChildItem -Path \"$env:LOCALAPPDATA\\Programs\\Matcha Search\" -Filter 'Uninstall*.exe' -Recurse | Select-Object -First 1 | ForEach-Object { Start-Process -FilePath $_.FullName -ArgumentList '/VERYSILENT' -Wait }"
+    },
+    "shortcuts": [
+        [
+            "$env:LOCALAPPDATA\\Programs\\Matcha Search\\MatchaSearch.exe",
+            "Matcha Search"
+        ]
+    ],
+    "persist": [
+        "MatchaSearch.exe"
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/Powerss1/matcha-search-releases/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "v([\\d.]+)"
+    },
+    "autoupdate": {
+        "url": "https://github.com/Powerss1/matcha-search-releases/releases/download/v$version/MatchaSearch-setup-x64-$version.exe"
+    }
+}
