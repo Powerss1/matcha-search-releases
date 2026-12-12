@@ -266,6 +266,7 @@
       <a href="#verify">Verify</a>
       <a href="#warning">Windows warning</a>
       <a href="#features">Features</a>
+      <a href="#agents">AI agents</a>
       <a href="tr/" hreflang="tr" lang="tr">Türkçe</a>
       <a href="https://github.com/Powerss1/matcha-search-releases/releases">Releases</a>
     </nav>
@@ -419,6 +420,25 @@
         <div class="glyph">↻</div>
         <h3>Signed updates</h3>
         <p>The updater reads <code>latest.json</code>, downloads over HTTPS and verifies SHA-256 before touching the install.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="agents">
+    <h2>For AI agents: the matcha-agent skill</h2>
+    <p class="sub">Matcha Search ships a local <strong>Agent Bridge</strong> (loopback only, per-launch token) that lets AI assistants — Claude Code, Qoder, Codex, Cursor, OpenClaw — drive <em>your visible</em> Matcha window: open tabs, click, fill, screenshot. Every action is highlighted in the page, sensitive steps (submit, pay, sign-in, password fields) pause for your in-browser approval, and you can stop the agent at any time.</p>
+    <div class="steps">
+      <div class="card step">
+        <h3>1 · Enable the bridge</h3>
+        <p>In Matcha Search: <code>Settings → Privacy → AI agent control</code>. The bridge listens on 127.0.0.1 only and is never exposed to the network.</p>
+      </div>
+      <div class="card step">
+        <h3>2 · Install the skill</h3>
+        <p>From <a href="https://clawhub.ai/powerss1/skills/matcha-agent">ClawHub</a> or clone the <a href="https://github.com/Powerss1/matcha-agent-skill">matcha-agent-skill repo</a> into your agent's skills folder (Markdown + a zero-dependency Node CLI).</p>
+      </div>
+      <div class="card step">
+        <h3>3 · Ask your agent</h3>
+        <p><em>“Open example.com in Matcha and summarize the page.”</em> The agent can only approve nothing itself — submissions wait for you.</p>
       </div>
     </div>
   </section>

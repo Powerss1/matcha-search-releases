@@ -155,6 +155,7 @@
       <a href="#install">Kurulum</a>
       <a href="#verify">Doğrulama</a>
       <a href="#features">Özellikler</a>
+      <a href="#agents">Yapay zekâ ajanları</a>
       <a href="../" hreflang="en" lang="en">English</a>
       <a href="https://github.com/Powerss1/matcha-search-releases/releases">Sürümler</a>
     </nav>
@@ -277,6 +278,16 @@
         <tr><td>Güncelleme</td><td>Arka planda sessiz</td><td>ECDSA imzalı manifest, kullanıcıya sorarak yerinde güncelleme</td></tr>
       </tbody>
     </table>
+  </section>
+
+  <section class="section" id="agents">
+    <h2>Yapay zekâ ajanları için: matcha-agent becerisi</h2>
+    <p class="sub">Matcha Search, yapay zekâ asistanlarının <strong>görünür Matcha pencerenizi</strong> sürmesine izin veren yerel bir <strong>Ajan Köprüsü</strong> (yalnızca loopback, her açılışta rastgele belirteç) sunar: Claude Code, Qoder, Codex, Cursor ve OpenClaw sekme açabilir, tıklayabilir, form doldurabilir, ekran görüntüsü alabilir. Her eylem sayfada vurgulanır; hassas adımlar (gönderme, ödeme, oturum açma, parola alanları) kendi onayınızı bekler ve ajanı her an durdurabilirsiniz.</p>
+    <div class="steps">
+      <div class="card step"><h3>1 · Köprüyü etkinleştirin</h3><p>Matcha Search içinde: <code>Ayarlar → Gizlilik → Yapay zekâ ajanı denetimi</code>. Köprü yalnızca 127.0.0.1 adresini dinler; dışa açılmaz.</p></div>
+      <div class="card step"><h3>2 · Beceriyi kurun</h3><p><a href="https://clawhub.ai/powerss1/skills/matcha-agent">ClawHub</a> sayfasından veya <a href="https://github.com/Powerss1/matcha-agent-skill">matcha-agent-skill deposundan</a> ajanınızın beceri klasörüne kopyalayın (Markdown yönergeleri + sıfır bağımlılıklı Node CLI).</p></div>
+      <div class="card step"><h3>3 · Asistanınıza sorun</h3><p><em>“example.com'u Matcha'da aç ve sayfayı özetle.”</em> Ajan hiçbir gönderimi kendi başına onaylayamaz; onay sizden beklenir.</p></div>
+    </div>
   </section>
 
   <section class="section">
